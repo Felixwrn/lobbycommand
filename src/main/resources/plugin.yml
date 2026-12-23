@@ -1,7 +1,7 @@
 name: LobbyCommand
 main: com.example.lobby.LobbyCommand
 version: 1.0
-api-version: '26.3'
+api-version: '26.4'
 commands:
   lobby:
     description: Send to lobby
